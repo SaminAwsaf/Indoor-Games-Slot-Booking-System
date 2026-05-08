@@ -1,0 +1,31 @@
+Functional Features Included in the Project
+
+1. Multi-day Slot Booking
+The same time slot can be booked for different days within the allowed booking range.
+
+2. Two-day Advance Booking Rule
+Users can book only for the current day, next day, or the day after next.
+
+3. Slot Conflict Prevention
+The same slot cannot be booked twice for the same day.
+
+4. Daily Booking Limit
+Maximum 3 bookings are allowed for one day.
+
+5. Individual and Group Booking
+Users can choose individual or group booking and store member count.
+
+6. Variable-length Name Storage
+Each booking stores a player/group name up to 20 characters.
+
+7. Booking Confirmation System
+Current-day booking can be changed from “Booked” to “Confirmed”.
+
+8. Admin Cancel Booking
+Admin can cancel a booking by selecting slot and date.
+
+9. No-show Auto Cancel Rule
+Admin can run a no-show check; unconfirmed current-day bookings are cancelled after 10 minutes from slot start.
+
+10. User and Admin Viewpoints
+User and Admin have separate menu options and responsibilities.
